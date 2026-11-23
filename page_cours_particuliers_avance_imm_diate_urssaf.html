@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours Particuliers d'Anglais à Domicile – Avance Immédiate Urssaf</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Police Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Style spécifique pour l'impression / export PDF demandé par l'Urssaf */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: white !important;
+            }
+            .shadow-sm, .shadow-md, .shadow-lg {
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Barre de navigation / En-tête -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+                    EN
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900 block leading-tight">[Ton Prénom et Nom]</span>
+                    <span class="text-xs text-slate-500 block">Cours d'anglais à domicile • Services à la Personne</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a href="#contact" class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium bg-blue-600 text-white hover:bg-blue-700 transition shadow-sm">
+                    Me contacter
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="bg-gradient-to-b from-white to-slate-50 pt-12 pb-10 border-b border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 mb-4">
+                <svg class="w-3.5 h-3.5 mr-1.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                Organisme déclaré Services à la Personne (SAP) • Éligible Avance Immédiate
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-4">
+                Cours particuliers d'anglais à domicile
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed">
+                Un accompagnement sur mesure chez vous (soutien scolaire, préparation aux examens, remise à niveau ou perfectionnement pour adultes) avec <strong>50 % de crédit d'impôt immédiat</strong>.
+            </p>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+
+        <!-- Section 1 : Grille Tarifaire -->
+        <section id="tarifs" aria-labelledby="tarifs-heading">
+            <div class="text-center mb-8">
+                <h2 id="tarifs-heading" class="text-2xl sm:text-3xl font-bold text-slate-900">Grille Tarifaire</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-1">
+                    Prestations dispensées exclusivement au domicile physique de l'élève en France.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Carte Tarif 1 heure -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold uppercase tracking-wider">
+                                Séance Individuelle
+                            </span>
+                            <span class="text-sm font-medium text-slate-500">Durée : 1 heure</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Cours particulier à domicile (1h)</h3>
+                        <p class="text-sm text-slate-600 mb-6">
+                            Idéal pour un suivi régulier, l'aide aux devoirs, la pratique orale ou une remise à niveau ciblée.
+                        </p>
+                    </div>
+
+                    <div class="pt-6 border-t border-slate-100">
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-sm text-slate-500">Tarif public TTC :</span>
+                            <span class="text-lg font-semibold text-slate-700">50,00 € <span class="text-xs font-normal text-slate-500">/ heure</span></span>
+                        </div>
+                        <div class="bg-blue-50/80 border border-blue-100 rounded-xl p-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs font-semibold uppercase tracking-wide text-blue-800 block">Après Avance Immédiate</span>
+                                <span class="text-xs text-blue-600">Crédit d'impôt de 50 % déduit</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-2xl sm:text-3xl font-bold text-blue-700">25,00 €</span>
+                                <span class="text-xs text-blue-700 block">reste à charge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Tarif 2 heures -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border-2 border-blue-600 shadow-md flex flex-col justify-between relative">
+                    <div class="absolute -top-3 right-6 bg-blue-600 text-white text-xs font-semibold px-3 py-0.5 rounded-full shadow-sm">
+                        Format Approfondi
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+                                Séance Intensive
+                            </span>
+                            <span class="text-sm font-medium text-slate-500">Durée : 2 heures</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Forfait 2 heures consécutives</h3>
+                        <p class="text-sm text-slate-600 mb-6">
+                            Recommandé pour la préparation d'examens, concours, certifications ou l'immersion linguistique approfondie.
+                        </p>
+                    </div>
+
+                    <div class="pt-6 border-t border-slate-100">
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-sm text-slate-500">Tarif public TTC :</span>
+                            <span class="text-lg font-semibold text-slate-700">100,00 € <span class="text-xs font-normal text-slate-500">/ 2 heures</span></span>
+                        </div>
+                        <div class="bg-blue-50/80 border border-blue-100 rounded-xl p-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs font-semibold uppercase tracking-wide text-blue-800 block">Après Avance Immédiate</span>
+                                <span class="text-xs text-blue-600">Crédit d'impôt de 50 % déduit</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-2xl sm:text-3xl font-bold text-blue-700">50,00 €</span>
+                                <span class="text-xs text-blue-700 block">reste à charge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-xs text-slate-500 text-center mt-4">
+                * TVA non applicable, article 293 B du Code Général des Impôts (CGI). Facturation mensuelle au réel selon les heures effectuées.
+            </p>
+        </section>
+
+        <!-- Section 2 : Dispositif Avance Immédiate (Mentions obligatoires Urssaf / DGFiP) -->
+        <section id="avance-immediate" aria-labelledby="avance-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <!-- Bandeau institutionnel -->
+            <div class="bg-slate-900 text-white px-6 sm:px-8 py-6">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div>
+                        <span class="inline-block text-xs font-semibold uppercase tracking-wider text-blue-300 mb-1">
+                            Dispositif officiel • Services à la Personne
+                        </span>
+                        <h2 id="avance-heading" class="text-xl sm:text-2xl font-bold">
+                            Le service Avance Immédiate de l'Urssaf
+                        </h2>
+                    </div>
+                    <div class="bg-white/10 border border-white/20 rounded-xl px-4 py-2.5 text-xs text-slate-100">
+                        Service mis en place par l'<strong>Urssaf</strong> et la<br class="hidden sm:inline"> <strong>Direction générale des Finances publiques (DGFiP)</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-8">
+                <!-- Présentation générale et caractère non obligatoire -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 space-y-3">
+                        <h3 class="text-lg font-semibold text-slate-900">Qu'est-ce que l'Avance Immédiate ?</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            L'Avance Immédiate est un service <strong>optionnel et gratuit</strong> mis en place par l'<strong>Urssaf</strong> et la <strong>Direction générale des Finances publiques</strong>. Il vous permet de déduire immédiatement votre crédit d'impôt de 50 % (article 199 sexdecies du CGI) lors du paiement de vos cours particuliers à domicile, sans avoir à avancer la totalité des frais ni attendre le remboursement de l'administration fiscale l'année suivante.
+                        </p>
+                    </div>
+
+                    <!-- Encadré caractère non obligatoire -->
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 flex flex-col justify-center">
+                        <div class="flex items-center space-x-2 text-amber-800 font-semibold text-sm mb-1.5">
+                            <svg class="w-5 h-5 text-amber-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span>Service non obligatoire</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-amber-900/90 leading-relaxed">
+                            L'adhésion au service Avance Immédiate est <strong>strictement facultative</strong>. Vous restez libre de régler vos prestations par les moyens de paiement habituels et de bénéficier de votre crédit d'impôt lors de votre déclaration annuelle de revenus.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Parcours d'activation client en 4 étapes -->
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900 mb-4">Fonctionnement et parcours d'activation pour le client</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Étape 1 -->
+                        <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+                            <div class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center mb-3">1</div>
+                            <h4 class="font-semibold text-slate-900 text-sm mb-1">Inscription par votre OSP</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Avec votre accord, votre Organisme de Services à la Personne (OSP) crée votre compte client auprès de l'Urssaf.
+                            </p>
+                        </div>
+
+                        <!-- Étape 2 -->
+                        <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+                            <div class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center mb-3">2</div>
+                            <h4 class="font-semibold text-slate-900 text-sm mb-1">Activation du compte</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Vous recevez un e-mail de l'Urssaf et devez <strong>activer votre compte sur le site dédié</strong> (<span class="font-medium text-slate-800">particulier.urssaf.fr</span>).
+                            </p>
+                        </div>
+
+                        <!-- Étape 3 -->
+                        <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+                            <div class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center mb-3">3</div>
+                            <h4 class="font-semibold text-slate-900 text-sm mb-1">Validation sous 48h</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Vous recevez les demandes de paiement émises par votre OSP sur votre compte et disposez de <strong>48 heures pour les valider ou les contester</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Étape 4 -->
+                        <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+                            <div class="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center mb-3">4</div>
+                            <h4 class="font-semibold text-slate-900 text-sm mb-1">Prélèvement à 50 %</h4>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Passé ce délai de 48h, l'Urssaf prélève automatiquement votre reste à charge (50 %) et reverse la totalité de la prestation à votre OSP.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conditions d'accès et d'utilisation -->
+                <div class="bg-slate-50 rounded-xl p-5 sm:p-6 border border-slate-200/80 space-y-4">
+                    <h3 class="text-base sm:text-lg font-semibold text-slate-900">Conditions d'accès et d'utilisation pour les clients</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-blue-600 mr-2.5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Être un particulier résidant fiscalement en France et disposer d'un numéro fiscal associé à votre état civil.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-blue-600 mr-2.5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Avoir déjà effectué au moins une déclaration de revenus auprès de l'administration fiscale française et être à jour de vos obligations fiscales.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-blue-600 mr-2.5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Disposer d'un compte bancaire domicilié en zone SEPA, d'une adresse e-mail valide et d'un numéro de téléphone portable.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-blue-600 mr-2.5 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Les prestations doivent être réalisées exclusivement à votre résidence principale ou secondaire située en France, à titre personnel (hors prise en charge par un tiers financeur).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Plafonds de crédit d'impôt & Interlocuteur unique -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                    <!-- Lien officiel plafonds -->
+                    <div class="border border-slate-200 rounded-xl p-5 flex flex-col justify-between bg-white">
+                        <div>
+                            <h4 class="font-semibold text-slate-900 text-sm sm:text-base mb-2">Plafonds annuels de crédit d'impôt</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 mb-4 leading-relaxed">
+                                Le bénéfice du crédit d'impôt pour l'emploi d'un salarié à domicile ou le recours à un organisme de services à la personne est soumis à des plafonds annuels réglementaires.
+                            </p>
+                        </div>
+                        <a href="https://www.impots.gouv.fr/portail/particulier/emploi-domicile" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-800 underline underline-offset-4 break-all">
+                            <span>https://www.impots.gouv.fr/portail/particulier/emploi-domicile</span>
+                            <svg class="w-4 h-4 ml-1.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Interlocuteur unique OSP -->
+                    <div class="border border-blue-200 bg-blue-50/50 rounded-xl p-5 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-semibold text-slate-900 text-sm sm:text-base mb-2">Une question sur le service ?</h4>
+                            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                En cas de question concernant le fonctionnement du service Avance Immédiate, l'activation de votre compte ou vos demandes de paiement, <strong>votre interlocuteur unique reste votre Organisme de Services à la Personne (OSP)</strong> :
+                            </p>
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-blue-200/70 text-xs sm:text-sm font-medium text-blue-900">
+                            [Ton Prénom et Nom / Nom de ta micro-entreprise] • [ton-email@exemple.fr]
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 : Contact et Mentions légales de l'Organisme -->
+        <section id="contact" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                <div class="space-y-2">
+                    <h2 class="text-xl font-bold text-slate-900">Informations de l'Organisme de Services à la Personne</h2>
+                    <p class="text-sm text-slate-600">
+                        Pour toute demande de cours particulier à domicile ou d'activation de l'Avance Immédiate :
+                    </p>
+                    <ul class="text-sm text-slate-700 space-y-1 pt-1">
+                        <li><strong>Prestataire :</strong> [Ton Prénom et Nom / Nom commercial]</li>
+                        <li><strong>Statut :</strong> Entrepreneur individuel (Micro-entreprise)</li>
+                        <li><strong>Numéro SIRET :</strong> [Ton numéro SIRET à 14 chiffres]</li>
+                        <li><strong>Déclaration Services à la Personne (Nova) :</strong> N° [Ton numéro de déclaration SAP]</li>
+                        <li><strong>Zone d'intervention :</strong> [Ta ville et agglomération, ex : Bordeaux et périphérie]</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 flex flex-col items-start sm:items-center text-left sm:text-center md:min-w-[260px]">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Contact direct</span>
+                    <a href="mailto:[ton-email@exemple.fr]" class="text-base font-bold text-blue-600 hover:text-blue-700 mb-1">
+                        [ton-email@exemple.fr]
+                    </a>
+                    <span class="text-sm text-slate-700 font-medium mb-4">[06 XX XX XX XX]</span>
+                    <button onclick="window.print()" class="no-print w-full inline-flex items-center justify-center px-4 py-2 rounded-lg text-xs font-medium bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition">
+                        <svg class="w-4 h-4 mr-1.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+                        </svg>
+                        Imprimer / Enregistrer en PDF
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="border-t border-slate-200 bg-white py-6 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+            <p>© 2026 [Ton Prénom et Nom] – Tous droits réservés.</p>
+            <p>Organisme déclaré Services à la Personne (Déclaration Nova n° [Ton numéro SAP]).</p>
+        </div>
+    </footer>
+
+</body>
+</html>
